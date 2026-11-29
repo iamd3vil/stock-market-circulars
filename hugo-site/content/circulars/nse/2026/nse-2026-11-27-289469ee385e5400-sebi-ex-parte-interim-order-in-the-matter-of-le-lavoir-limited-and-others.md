@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/INVG77638.zip
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-11-28T21:18:58.628477'
+  processed_at: '2026-11-29T00:26:03.852852'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
