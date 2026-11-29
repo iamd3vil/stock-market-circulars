@@ -6,9 +6,9 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CMPT77661.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-11-29T00:23:22.587421'
+  processed_at: '2026-11-29T03:13:11.758964'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-11-27T00:00:00+05:30'
 rss_url: https://nsearchives.nseindia.com/content/circulars/CMPT77661.pdf
