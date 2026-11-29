@@ -6,9 +6,9 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/INVG77660.zip
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-11-29T12:13:09.834224'
+  processed_at: '2026-11-29T15:11:56.213630'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-11-27T00:00:00+05:30'
 rss_url: https://nsearchives.nseindia.com/content/circulars/INVG77660.zip
