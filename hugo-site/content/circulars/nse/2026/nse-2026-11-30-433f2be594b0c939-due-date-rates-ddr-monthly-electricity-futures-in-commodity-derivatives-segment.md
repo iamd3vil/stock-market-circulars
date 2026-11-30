@@ -6,9 +6,9 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/COM77663.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-11-30T06:14:52.789525'
+  processed_at: '2026-11-30T09:13:14.785416'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-11-30T00:00:00+05:30'
 rss_url: https://nsearchives.nseindia.com/content/circulars/COM77663.pdf
