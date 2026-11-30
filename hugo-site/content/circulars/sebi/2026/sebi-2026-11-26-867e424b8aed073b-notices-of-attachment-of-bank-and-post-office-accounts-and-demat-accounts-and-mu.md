@@ -2,13 +2,13 @@
 circular_id: 867e424b8aed073b
 draft: true
 guid: https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15901-and-15902-of-2026-dated-november-26-2026-against-satyen-bhupendra-dalal-pan-aacpd-_105974.html
-pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795774510693_4.pdf
+pdf_url: https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15901-and-15902-of-2026-dated-november-26-2026-against-satyen-bhupendra-dalal-pan-aacpd-_105974.html
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-11-30T09:17:00.186986'
+  processed_at: '2026-11-30T12:21:29.381495'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-11-26T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15901-and-15902-of-2026-dated-november-26-2026-against-satyen-bhupendra-dalal-pan-aacpd-_105974.html
