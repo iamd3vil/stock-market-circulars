@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CD77641.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-11-30T00:24:12.311040'
+  processed_at: '2026-11-30T03:21:03.065287'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
