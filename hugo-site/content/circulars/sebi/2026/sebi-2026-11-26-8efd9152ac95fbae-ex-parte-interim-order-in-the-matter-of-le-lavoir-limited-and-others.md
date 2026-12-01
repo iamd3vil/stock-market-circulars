@@ -6,9 +6,9 @@ pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/ORDER_1795685941.
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-01T00:38:11.100786'
+  processed_at: '2026-12-01T03:34:05.005783'
   processor_version: '2.0'
-  stage: download_failed
+  stage: ai_failed
   status: failed
 published_date: '2026-11-26T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/enforcement/orders/nov-2026/ex-parte-interim-order-in-the-matter-of-le-lavoir-limited-and-others_105966.html

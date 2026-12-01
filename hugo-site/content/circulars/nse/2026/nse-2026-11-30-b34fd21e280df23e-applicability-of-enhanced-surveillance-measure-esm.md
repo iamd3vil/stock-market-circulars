@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/SURV77675.zip
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-01T00:34:46.975438'
+  processed_at: '2026-12-01T03:23:16.512669'
   processor_version: '2.0'
   stage: ai_failed
   status: failed

@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/FAOP77683.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-01T00:33:42.732384'
+  processed_at: '2026-12-01T03:22:41.974688'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
