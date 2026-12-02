@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/MSD77699.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-02T03:17:25.366809'
+  processed_at: '2026-12-02T06:26:51.734599'
   processor_version: '2.0'
   stage: ai_failed
   status: failed

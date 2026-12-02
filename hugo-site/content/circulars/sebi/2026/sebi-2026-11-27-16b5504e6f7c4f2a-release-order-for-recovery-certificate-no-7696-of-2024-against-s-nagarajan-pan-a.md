@@ -6,7 +6,7 @@ pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795782608745_2.p
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-02T03:24:33.641592'
+  processed_at: '2026-12-02T06:34:42.649465'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
