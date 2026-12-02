@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/ISC77719.zip
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-02T18:27:47.281591'
+  processed_at: '2026-12-02T21:33:35.658834'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
