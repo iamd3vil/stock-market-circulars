@@ -6,9 +6,9 @@ pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796120114329_5.p
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-02T15:27:51.917299'
+  processed_at: '2026-12-02T18:31:48.556700'
   processor_version: '2.0'
-  stage: download_failed
+  stage: ai_failed
   status: failed
 published_date: '2026-11-27T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-27-2026-issued-under-rc-4759-of-2022-drawn-against-active-rural-development-india-limited-aajca8863d-dilip-kumar-diwakar-abgpd2004e-polanki-umashankar-rao-a-_106015.html
