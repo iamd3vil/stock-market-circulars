@@ -6,9 +6,9 @@ pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795774510693_2.p
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-02T06:36:00.103093'
+  processed_at: '2026-12-02T09:18:11.028681'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-11-27T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/sebi-order-for-compliance-general-remittance-order-dated-27-11-2026-in-recovery-certificate-no-2862-of-2020-issued-against-rohini-popatlal-parikh-in-the-matter-of-kushal-tradelink-ltd-_105970.html
