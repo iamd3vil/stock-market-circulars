@@ -2,13 +2,13 @@
 circular_id: d3a0d9c858945f6f
 draft: true
 guid: https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-the-matter-of-gb-global-limited-earlier-known-as-mandhana-industries-limited-_106006.html
-pdf_url: https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-the-matter-of-gb-global-limited-earlier-known-as-mandhana-industries-limited-_106006.html
+pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796056917203.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-04T03:25:08.138801'
+  processed_at: '2026-12-04T06:21:06.806439'
   processor_version: '2.0'
-  stage: download_failed
+  stage: ai_failed
   status: failed
 published_date: '2026-11-30T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-the-matter-of-gb-global-limited-earlier-known-as-mandhana-industries-limited-_106006.html

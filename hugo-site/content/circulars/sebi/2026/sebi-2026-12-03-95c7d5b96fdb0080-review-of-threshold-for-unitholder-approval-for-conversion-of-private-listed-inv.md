@@ -2,13 +2,13 @@
 circular_id: 95c7d5b96fdb0080
 draft: true
 guid: https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html
-pdf_url: https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html
+pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796296541191.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-04T03:24:46.196790'
+  processed_at: '2026-12-04T06:18:28.071021'
   processor_version: '2.0'
-  stage: download_failed
+  stage: ai_failed
   status: failed
 published_date: '2026-12-03T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html
