@@ -6,9 +6,9 @@ pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796124606977_2.p
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-04T09:16:21.033054'
+  processed_at: '2026-12-04T12:20:32.165733'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-12-01T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-7704-of-2024-issued-to-raja-p-in-the-matter-of-arvind-remedies-ltd-_106025.html

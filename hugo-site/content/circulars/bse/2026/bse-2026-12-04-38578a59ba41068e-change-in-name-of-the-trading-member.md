@@ -1,0 +1,19 @@
+---
+circular_id: 38578a59ba41068e
+draft: true
+guid: https://www.bseindia.com/downloads/UploadDocs/Notices/20261204-8/20261204-8.pdf
+pdf_url: https://www.bseindia.com/downloads/UploadDocs/Notices/20261204-8/20261204-8.pdf
+processing:
+  attempts: 1
+  content_hash: ''
+  processed_at: '2026-12-04T12:15:51.693068'
+  processor_version: '2.0'
+  stage: ai_failed
+  status: failed
+published_date: '2026-12-04T10:02:52+00:00'
+rss_url: https://www.bseindia.com/downloads/UploadDocs/Notices/20261204-8/20261204-8.pdf
+source: bse
+title: Change in Name of the Trading Member
+---
+
+Processing in progress...
