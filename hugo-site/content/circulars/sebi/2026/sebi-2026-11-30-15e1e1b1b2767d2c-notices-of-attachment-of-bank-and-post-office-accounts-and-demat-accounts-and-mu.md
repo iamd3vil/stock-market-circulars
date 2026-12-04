@@ -2,13 +2,13 @@
 circular_id: 15e1e1b1b2767d2c
 draft: true
 guid: https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15913-and-15914-of-2026-dated-november-30-2026-against-natasha-sinha-aaups3146b-in-the-_106042.html
-pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796294715370_1.pdf
+pdf_url: https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15913-and-15914-of-2026-dated-november-30-2026-against-natasha-sinha-aaups3146b-in-the-_106042.html
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-04T00:37:44.673715'
+  processed_at: '2026-12-04T03:25:05.822002'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-11-30T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15913-and-15914-of-2026-dated-november-30-2026-against-natasha-sinha-aaups3146b-in-the-_106042.html
