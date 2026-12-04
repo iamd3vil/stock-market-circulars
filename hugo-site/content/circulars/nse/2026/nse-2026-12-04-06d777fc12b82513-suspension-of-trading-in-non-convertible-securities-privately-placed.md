@@ -6,9 +6,9 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CML77762.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-04T18:27:26.652389'
+  processed_at: '2026-12-04T21:20:22.966276'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-12-04T00:00:00+05:30'
 rss_url: https://nsearchives.nseindia.com/content/circulars/CML77762.pdf
