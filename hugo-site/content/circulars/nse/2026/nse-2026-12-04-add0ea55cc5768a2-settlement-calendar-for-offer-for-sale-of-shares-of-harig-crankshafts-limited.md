@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CMPT77785.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-04T21:20:01.600266'
+  processed_at: '2026-12-05T00:28:49.122437'
   processor_version: '2.0'
   stage: download_failed
   status: failed
