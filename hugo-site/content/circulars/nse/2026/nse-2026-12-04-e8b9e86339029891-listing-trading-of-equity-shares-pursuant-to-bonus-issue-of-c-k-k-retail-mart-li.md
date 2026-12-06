@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CML77771.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-06T00:28:17.018921'
+  processed_at: '2026-12-06T03:27:38.794143'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
