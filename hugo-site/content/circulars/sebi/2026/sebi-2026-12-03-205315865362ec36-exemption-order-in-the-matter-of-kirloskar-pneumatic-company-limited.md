@@ -6,7 +6,7 @@ pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_k
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-07T09:19:46.684823'
+  processed_at: '2026-12-07T12:14:05.199905'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
