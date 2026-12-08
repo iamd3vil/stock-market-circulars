@@ -6,7 +6,7 @@ pdf_url: https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/order%20Appeal%20
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-08T03:27:35.852489'
+  processed_at: '2026-12-08T06:22:38.392577'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
