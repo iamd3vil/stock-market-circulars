@@ -6,14 +6,14 @@ pdf_url: https://www.bseindia.com/downloads/UploadDocs/Notices/20261208-34/20261
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-08T15:19:53.878455'
+  processed_at: '2026-12-08T18:23:03.461746'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
 published_date: '2026-12-08T14:52:38+00:00'
 rss_url: https://www.bseindia.com/downloads/UploadDocs/Notices/20261208-34/20261208-34.pdf
 source: bse
-title: Public issue of  INCRED HOLDINGS LIMITED, -Allocation to Anchor Investor
+title: Public issue of  INCRED HOLDINGS LIMITED - Allocation to Anchor Investor
 ---
 
 Processing in progress...
