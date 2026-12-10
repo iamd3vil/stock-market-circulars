@@ -1,0 +1,19 @@
+---
+circular_id: 2d8a25afee91055f
+draft: true
+guid: https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-47/20261210-47.pdf
+pdf_url: https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-47/20261210-47.pdf
+processing:
+  attempts: 1
+  content_hash: ''
+  processed_at: '2026-12-10T15:28:12.893721'
+  processor_version: '2.0'
+  stage: ai_failed
+  status: failed
+published_date: '2026-12-10T13:47:49+00:00'
+rss_url: https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-47/20261210-47.pdf
+source: bse
+title: Listing of Equity Shares of Travelstack Tech Limited
+---
+
+Processing in progress...

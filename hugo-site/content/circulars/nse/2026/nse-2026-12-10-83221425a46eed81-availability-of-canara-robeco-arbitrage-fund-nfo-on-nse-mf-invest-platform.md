@@ -1,0 +1,19 @@
+---
+circular_id: 83221425a46eed81
+draft: true
+guid: https://nsearchives.nseindia.com/content/circulars/NMF77877.pdf
+pdf_url: https://nsearchives.nseindia.com/content/circulars/NMF77877.pdf
+processing:
+  attempts: 1
+  content_hash: ''
+  processed_at: '2026-12-10T15:36:31.786829'
+  processor_version: '2.0'
+  stage: ai_failed
+  status: failed
+published_date: '2026-12-10T00:00:00+05:30'
+rss_url: https://nsearchives.nseindia.com/content/circulars/NMF77877.pdf
+source: nse
+title: Availability of Canara Robeco Arbitrage Fund NFO on NSE MF Invest Platform
+---
+
+Processing in progress...
