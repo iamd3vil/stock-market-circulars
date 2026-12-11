@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/COMP77884.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-11T03:29:51.728556'
+  processed_at: '2026-12-11T06:24:03.771157'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
