@@ -1,0 +1,19 @@
+---
+circular_id: cd2398ad21f83481
+draft: true
+guid: https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-705-2026.pdf
+pdf_url: https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-705-2026.pdf?sfvrsn=38672623_1
+processing:
+  attempts: 1
+  content_hash: ''
+  processed_at: '2026-12-11T18:31:28.287527'
+  processor_version: '2.0'
+  stage: ai_failed
+  status: failed
+published_date: '2026-12-11T00:00:00+05:30'
+rss_url: https://www.mcxindia.com/docs/default-source/circulars/english/2026/december/circular-705-2026.pdf?sfvrsn=38672623_1
+source: mcx
+title: Availability Trade API and Trade File in GZ format
+---
+
+Processing in progress...
