@@ -6,7 +6,7 @@ pdf_url: https://www.bseindia.com/downloads/UploadDocs/Notices/20261210-46/20261
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-11T00:25:05.659173'
+  processed_at: '2026-12-11T03:22:28.833305'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
