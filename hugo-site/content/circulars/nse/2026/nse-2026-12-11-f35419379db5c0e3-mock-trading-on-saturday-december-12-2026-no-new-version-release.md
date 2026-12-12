@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/SLBS77915.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-12T18:27:11.405822'
+  processed_at: '2026-12-12T21:24:10.195358'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
