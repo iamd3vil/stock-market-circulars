@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/NMF77933.zip
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-13T03:15:50.371172'
+  processed_at: '2026-12-13T06:14:19.449809'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
