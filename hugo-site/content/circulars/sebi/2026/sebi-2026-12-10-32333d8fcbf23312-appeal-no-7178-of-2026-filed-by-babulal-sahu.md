@@ -6,7 +6,7 @@ pdf_url: https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%2071
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-12T21:27:25.383636'
+  processed_at: '2026-12-13T00:34:55.388203'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
