@@ -6,9 +6,9 @@ pdf_url: https://www.mcxindia.com/docs/default-source/circulars/english/2026/nov
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-13T09:32:10.051891'
+  processed_at: '2026-12-13T12:26:30.691344'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-11-27T00:00:00+05:30'
 rss_url: https://www.mcxindia.com/docs/default-source/circulars/english/2026/november/update-on-settlement-procedure-(ddr)-for-electricity-futures-(monthly-base-load)-contracts.pdf?sfvrsn=6944e7a2_1
