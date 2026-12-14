@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/COM77912.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-14T03:32:34.871646'
+  processed_at: '2026-12-14T06:27:15.007142'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
