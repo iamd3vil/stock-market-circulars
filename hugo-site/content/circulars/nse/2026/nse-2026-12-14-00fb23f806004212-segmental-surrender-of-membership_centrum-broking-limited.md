@@ -6,9 +6,9 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/COMP77938.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-14T12:25:10.901608'
+  processed_at: '2026-12-14T15:38:48.063474'
   processor_version: '2.0'
-  stage: download_failed
+  stage: ai_failed
   status: failed
 published_date: '2026-12-14T00:00:00+05:30'
 rss_url: https://nsearchives.nseindia.com/content/circulars/COMP77938.pdf
