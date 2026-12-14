@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/IPO77925.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-14T06:25:35.854408'
+  processed_at: '2026-12-14T09:15:41.120389'
   processor_version: '2.0'
   stage: ai_failed
   status: failed

@@ -6,9 +6,9 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CML77935.zip
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-14T06:24:31.046753'
+  processed_at: '2026-12-14T09:14:31.272905'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-12-11T00:00:00+05:30'
 rss_url: https://nsearchives.nseindia.com/content/circulars/CML77935.zip

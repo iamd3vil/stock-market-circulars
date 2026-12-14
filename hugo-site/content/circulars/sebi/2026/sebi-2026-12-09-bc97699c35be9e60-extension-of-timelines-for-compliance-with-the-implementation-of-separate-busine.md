@@ -6,9 +6,9 @@ pdf_url: https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-14T06:33:19.321958'
+  processed_at: '2026-12-14T09:28:16.553409'
   processor_version: '2.0'
-  stage: download_failed
+  stage: ai_failed
   status: failed
 published_date: '2026-12-09T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf
