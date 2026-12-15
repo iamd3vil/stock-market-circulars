@@ -6,7 +6,7 @@ pdf_url: https://www.mcxindia.com/docs/default-source/circulars/english/2026/dec
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-14T21:55:48.080205'
+  processed_at: '2026-12-15T00:46:15.897521'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
