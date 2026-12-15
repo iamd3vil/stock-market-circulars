@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/INSP77972.zip
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-15T18:33:02.916069'
+  processed_at: '2026-12-15T21:32:05.305403'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
