@@ -6,9 +6,9 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CMPT77992.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-16T06:48:38.521525'
+  processed_at: '2026-12-16T09:19:07.649961'
   processor_version: '2.0'
-  stage: download_failed
+  stage: ai_failed
   status: failed
 published_date: '2026-12-15T00:00:00+05:30'
 rss_url: https://nsearchives.nseindia.com/content/circulars/CMPT77992.pdf
