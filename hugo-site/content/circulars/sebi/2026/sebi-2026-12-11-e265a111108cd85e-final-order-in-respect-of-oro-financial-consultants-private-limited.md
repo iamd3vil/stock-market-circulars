@@ -6,7 +6,7 @@ pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/ORDER_1796980768.
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-16T15:31:35.843909'
+  processed_at: '2026-12-16T18:30:16.055577'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
