@@ -1,0 +1,19 @@
+---
+circular_id: 80fd173139fed9f1
+draft: true
+guid: https://nsearchives.nseindia.com/content/circulars/SURV78034.zip
+pdf_url: https://nsearchives.nseindia.com/content/circulars/SURV78034.zip
+processing:
+  attempts: 1
+  content_hash: ''
+  processed_at: '2026-12-17T15:37:40.426642'
+  processor_version: '2.0'
+  stage: ai_failed
+  status: failed
+published_date: '2026-12-17T00:00:00+05:30'
+rss_url: https://nsearchives.nseindia.com/content/circulars/SURV78034.zip
+source: nse
+title: Applicability of Short-Term Additional Surveillance Measure (ST-ASM)
+---
+
+Processing in progress...
