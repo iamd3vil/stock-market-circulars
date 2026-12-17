@@ -1,0 +1,19 @@
+---
+circular_id: 020f035c77f5d71b
+draft: true
+guid: https://nsearchives.nseindia.com/content/circulars/CML78031.pdf
+pdf_url: https://nsearchives.nseindia.com/content/circulars/CML78031.pdf
+processing:
+  attempts: 1
+  content_hash: ''
+  processed_at: '2026-12-17T12:24:56.290982'
+  processor_version: '2.0'
+  stage: ai_failed
+  status: failed
+published_date: '2026-12-17T00:00:00+05:30'
+rss_url: https://nsearchives.nseindia.com/content/circulars/CML78031.pdf
+source: nse
+title: Suspension of trading in Non-Convertible Securities (Privately Placed)
+---
+
+Processing in progress...
