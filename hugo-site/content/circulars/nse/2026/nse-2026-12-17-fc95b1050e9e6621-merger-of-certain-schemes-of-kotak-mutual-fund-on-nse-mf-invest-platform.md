@@ -6,9 +6,9 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/NMF78043.zip
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-17T15:36:33.870396'
+  processed_at: '2026-12-17T18:31:58.315361'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-12-17T00:00:00+05:30'
 rss_url: https://nsearchives.nseindia.com/content/circulars/NMF78043.zip
