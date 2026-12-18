@@ -6,9 +6,9 @@ pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797503409960_1.p
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-18T09:19:07.284223'
+  processed_at: '2026-12-18T12:33:50.756144'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-12-16T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-stakeboat-capital-trust-ii_106334.html
