@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CD78050.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-18T18:43:46.995188'
+  processed_at: '2026-12-18T21:15:45.837354'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
