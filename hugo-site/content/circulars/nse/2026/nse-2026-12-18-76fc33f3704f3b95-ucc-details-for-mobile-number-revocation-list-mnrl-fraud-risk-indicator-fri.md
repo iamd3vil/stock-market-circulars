@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/ISC78073.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-19T06:23:57.299814'
+  processed_at: '2026-12-19T09:23:33.169026'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
