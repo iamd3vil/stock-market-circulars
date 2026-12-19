@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/EGR78053.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-19T00:22:04.427809'
+  processed_at: '2026-12-19T03:24:00.762955'
   processor_version: '2.0'
   stage: download_failed
   status: failed
