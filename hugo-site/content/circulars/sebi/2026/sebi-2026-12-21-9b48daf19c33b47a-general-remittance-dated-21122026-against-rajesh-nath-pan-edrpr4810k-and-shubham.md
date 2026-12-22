@@ -2,11 +2,11 @@
 circular_id: 9b48daf19c33b47a
 draft: true
 guid: https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-rajesh-nath-pan-edrpr4810k-and-shubham-rai-pan-dxspr9776l-defaulters-in-the-matter-of-unregistered-investment-advisory-under-recovery-certificate-_106395.html
-pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797849909702_2.pdf
+pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797923171912.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-22T06:29:16.792682'
+  processed_at: '2026-12-22T09:18:17.446170'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
