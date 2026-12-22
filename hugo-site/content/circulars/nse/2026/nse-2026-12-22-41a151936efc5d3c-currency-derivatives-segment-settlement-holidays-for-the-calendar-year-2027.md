@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CD78137.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-22T15:19:51.578728'
+  processed_at: '2026-12-22T18:31:18.713053'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
