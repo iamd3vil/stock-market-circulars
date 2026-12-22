@@ -1,0 +1,19 @@
+---
+circular_id: 765f0b0c9de94950
+draft: true
+guid: https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-54/20261222-54.pdf
+pdf_url: https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-54/20261222-54.pdf
+processing:
+  attempts: 1
+  content_hash: ''
+  processed_at: '2026-12-22T15:31:48.695804'
+  processor_version: '2.0'
+  stage: ai_failed
+  status: failed
+published_date: '2026-12-22T14:47:08+00:00'
+rss_url: https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-54/20261222-54.pdf
+source: bse
+title: Applicability of Long Term Additional Surveillance Measure (LT-ASM)
+---
+
+Processing in progress...

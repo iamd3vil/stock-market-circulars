@@ -1,0 +1,19 @@
+---
+circular_id: 0688bd3f9f7623e6
+draft: true
+guid: https://nsearchives.nseindia.com/content/circulars/FAOP78126.pdf
+pdf_url: https://nsearchives.nseindia.com/content/circulars/FAOP78126.pdf
+processing:
+  attempts: 1
+  content_hash: ''
+  processed_at: '2026-12-22T15:21:02.173974'
+  processor_version: '2.0'
+  stage: ai_failed
+  status: failed
+published_date: '2026-12-22T00:00:00+05:30'
+rss_url: https://nsearchives.nseindia.com/content/circulars/FAOP78126.pdf
+source: nse
+title: Exclusion of Futures and Options contracts on NBCC
+---
+
+Processing in progress...

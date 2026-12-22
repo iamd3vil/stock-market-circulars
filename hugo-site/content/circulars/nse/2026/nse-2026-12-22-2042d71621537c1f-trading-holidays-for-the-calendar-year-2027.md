@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-22T12:15:02.167766'
+  processed_at: '2026-12-22T15:22:33.151171'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
