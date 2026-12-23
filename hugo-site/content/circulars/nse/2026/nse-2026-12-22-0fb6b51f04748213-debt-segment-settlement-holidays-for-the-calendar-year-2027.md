@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/DS78134.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-23T03:41:43.096355'
+  processed_at: '2026-12-23T09:21:54.671885'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
