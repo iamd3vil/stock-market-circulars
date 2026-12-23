@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/DS78151.zip
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-23T12:30:01.389902'
+  processed_at: '2026-12-23T18:47:01.752740'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
