@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/MSD78162.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-23T18:45:31.386977'
+  processed_at: '2026-12-23T21:20:32.777428'
   processor_version: '2.0'
   stage: ai_failed
   status: failed

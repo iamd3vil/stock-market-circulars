@@ -6,7 +6,7 @@ pdf_url: https://www.mcxindia.com/docs/default-source/about-us/circular-722-2026
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-23T18:52:43.144074'
+  processed_at: '2026-12-23T21:40:10.218722'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
