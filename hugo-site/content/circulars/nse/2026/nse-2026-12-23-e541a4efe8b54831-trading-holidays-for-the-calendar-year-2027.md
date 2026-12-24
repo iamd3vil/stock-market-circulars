@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/NMF78143.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-23T21:22:48.915097'
+  processed_at: '2026-12-24T01:03:06.809642'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
