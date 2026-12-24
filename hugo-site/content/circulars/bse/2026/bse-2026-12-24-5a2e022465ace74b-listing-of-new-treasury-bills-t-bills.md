@@ -1,0 +1,19 @@
+---
+circular_id: 5a2e022465ace74b
+draft: true
+guid: https://www.bseindia.com/downloads/UploadDocs/Notices/20261224-28/20261224-28.pdf
+pdf_url: https://www.bseindia.com/downloads/UploadDocs/Notices/20261224-28/20261224-28.pdf
+processing:
+  attempts: 1
+  content_hash: ''
+  processed_at: '2026-12-24T15:19:04.183585'
+  processor_version: '2.0'
+  stage: ai_failed
+  status: failed
+published_date: '2026-12-24T12:15:50+00:00'
+rss_url: https://www.bseindia.com/downloads/UploadDocs/Notices/20261224-28/20261224-28.pdf
+source: bse
+title: Listing of new Treasury Bills (T-Bills)
+---
+
+Processing in progress...
