@@ -6,9 +6,9 @@ pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797611267961.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-24T06:53:31.649813'
+  processed_at: '2026-12-24T09:22:24.552941'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-12-18T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html

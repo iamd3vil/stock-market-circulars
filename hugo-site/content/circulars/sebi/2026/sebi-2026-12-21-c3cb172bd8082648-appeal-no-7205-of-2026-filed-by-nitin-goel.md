@@ -6,9 +6,9 @@ pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797851145046.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-24T06:52:16.081033'
+  processed_at: '2026-12-24T09:20:02.008690'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-12-21T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html

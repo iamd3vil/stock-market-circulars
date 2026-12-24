@@ -2,13 +2,13 @@
 circular_id: 9c2e01111a524496
 draft: true
 guid: https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-kaushtubh-credit-and-holdings-pvt-ltd-in-the-matter-of-alka-india-ltd-under-recovery-certificate-no-9003-of-2026_106418.html
-pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797939910428_1.pdf
+pdf_url: https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-kaushtubh-credit-and-holdings-pvt-ltd-in-the-matter-of-alka-india-ltd-under-recovery-certificate-no-9003-of-2026_106418.html
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-24T06:52:58.357525'
+  processed_at: '2026-12-24T09:26:04.764556'
   processor_version: '2.0'
-  stage: ai_failed
+  stage: download_failed
   status: failed
 published_date: '2026-12-18T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-kaushtubh-credit-and-holdings-pvt-ltd-in-the-matter-of-alka-india-ltd-under-recovery-certificate-no-9003-of-2026_106418.html
