@@ -6,9 +6,9 @@ pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798023865192.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-24T09:18:24.388877'
+  processed_at: '2026-12-24T12:37:04.375808'
   processor_version: '2.0'
-  stage: download_failed
+  stage: ai_failed
   status: failed
 published_date: '2026-12-23T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-the-matter-of-certain-investment-advisers-and-research-analysts_106451.html

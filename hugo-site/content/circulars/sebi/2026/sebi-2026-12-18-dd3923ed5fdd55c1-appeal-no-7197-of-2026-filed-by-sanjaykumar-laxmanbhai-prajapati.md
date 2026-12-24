@@ -6,7 +6,7 @@ pdf_url: https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7197-of-2
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-24T09:29:36.242960'
+  processed_at: '2026-12-24T12:45:38.270946'
   processor_version: '2.0'
   stage: download_failed
   status: failed

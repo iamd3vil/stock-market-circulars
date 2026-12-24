@@ -2,11 +2,11 @@
 circular_id: c3cb172bd8082648
 draft: true
 guid: https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html
-pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797851145046.pdf
+pdf_url: https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-24T09:20:02.008690'
+  processed_at: '2026-12-24T12:43:22.340011'
   processor_version: '2.0'
   stage: download_failed
   status: failed
