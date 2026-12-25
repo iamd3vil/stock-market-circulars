@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CML78205.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-25T18:34:56.374354'
+  processed_at: '2026-12-25T21:17:32.265105'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
