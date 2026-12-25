@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CD78199.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-25T00:39:53.090576'
+  processed_at: '2026-12-25T03:23:56.184298'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
