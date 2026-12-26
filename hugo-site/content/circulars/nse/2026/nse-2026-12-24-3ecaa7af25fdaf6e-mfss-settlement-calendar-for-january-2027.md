@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/MFSS78171.zip
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-26T18:19:36.481083'
+  processed_at: '2026-12-26T21:31:00.457021'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
