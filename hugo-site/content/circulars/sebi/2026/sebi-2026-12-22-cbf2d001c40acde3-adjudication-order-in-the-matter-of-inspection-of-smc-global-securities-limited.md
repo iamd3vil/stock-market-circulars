@@ -6,9 +6,9 @@ pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/ORDER_1797931670.
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-27T18:40:18.515549'
+  processed_at: '2026-12-27T21:37:05.649553'
   processor_version: '2.0'
-  stage: download_failed
+  stage: ai_failed
   status: failed
 published_date: '2026-12-22T00:00:00+05:30'
 rss_url: https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-inspection-of-smc-global-securities-limited_106417.html
