@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CMPT78241.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-28T12:17:54.687262'
+  processed_at: '2026-12-28T15:32:35.678922'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
