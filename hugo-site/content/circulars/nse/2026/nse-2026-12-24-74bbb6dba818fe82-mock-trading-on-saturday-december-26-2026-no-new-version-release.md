@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/SLBS78197.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-27T21:33:51.979980'
+  processed_at: '2026-12-28T00:35:21.799943'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
