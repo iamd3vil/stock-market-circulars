@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/EGR78196.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-28T06:55:08.577277'
+  processed_at: '2026-12-28T09:24:09.065249'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
