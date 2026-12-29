@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/FAOP78242.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-29T06:20:21.648749'
+  processed_at: '2026-12-29T09:22:59.068088'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
