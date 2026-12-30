@@ -2,11 +2,11 @@
 circular_id: d64fffd439c7c5a2
 draft: true
 guid: https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-regulations-2001-last-amended-on-december-29-2026-_106530.html
-pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798615064239.pdf
+pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798623811260.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-30T09:33:54.759691'
+  processed_at: '2026-12-30T12:24:27.596280'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
