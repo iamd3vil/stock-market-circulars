@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/COM78268.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-30T06:16:00.366942'
+  processed_at: '2026-12-30T09:30:28.301900'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
