@@ -1,0 +1,19 @@
+---
+circular_id: acae2e84ab810652
+draft: true
+guid: https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7207-of-2026-filed-by-yogesh-maan_106568.html
+pdf_url: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798709601664.pdf
+processing:
+  attempts: 1
+  content_hash: ''
+  processed_at: '2026-12-31T15:48:47.170494'
+  processor_version: '2.0'
+  stage: ai_failed
+  status: failed
+published_date: '2026-12-31T00:00:00+05:30'
+rss_url: https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7207-of-2026-filed-by-yogesh-maan_106568.html
+source: sebi
+title: Appeal No. 7207 of 2026 filed by Yogesh Maan
+---
+
+Processing in progress...
