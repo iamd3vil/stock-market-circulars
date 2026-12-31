@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CML78310.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-31T18:31:47.110072'
+  processed_at: '2026-12-31T21:26:34.818129'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
