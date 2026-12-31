@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CML78293.zip
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2026-12-30T23:50:41.116860'
+  processed_at: '2026-12-31T00:34:18.371879'
   processor_version: '2.0'
   stage: download_failed
   status: failed
