@@ -6,7 +6,7 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/COM78309.pdf
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2027-01-01T00:39:32.869618'
+  processed_at: '2027-01-01T06:29:45.700336'
   processor_version: '2.0'
   stage: ai_failed
   status: failed
