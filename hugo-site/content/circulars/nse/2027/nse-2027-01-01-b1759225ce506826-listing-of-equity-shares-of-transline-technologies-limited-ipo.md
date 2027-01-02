@@ -6,9 +6,9 @@ pdf_url: https://nsearchives.nseindia.com/content/circulars/CML78351.zip
 processing:
   attempts: 1
   content_hash: ''
-  processed_at: '2027-01-01T23:23:31.304058'
+  processed_at: '2027-01-02T04:37:20.908494'
   processor_version: '2.0'
-  stage: download_failed
+  stage: ai_failed
   status: failed
 published_date: '2027-01-01T00:00:00+05:30'
 rss_url: https://nsearchives.nseindia.com/content/circulars/CML78351.zip
